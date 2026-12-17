@@ -7,7 +7,7 @@ description: "Il metodo del mio laboratorio quant simulato: come evitare di fars
 > [!warning] Solo simulazioni
 > Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
 
-Il metodo del mio [[progetti|laboratorio quant simulato]]. Ordine di lettura consigliato:
+Il metodo del mio [[laboratorio-quant|laboratorio quant simulato]]. Ordine di lettura consigliato:
 
 1. [[lezioni-del-quant|Le lezioni in 8 punti]]: la sintesi di tutto
 2. [[battere-il-mercato|Battere il mercato]]: cosa vuol dire un confronto giusto

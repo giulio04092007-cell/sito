@@ -123,3 +123,31 @@ article table td:first-child strong {
   font-size: 1.15em;
   white-space: nowrap;
 }
+
+// pagine del portfolio: niente grafo/indice a destra, niente titolo automatico in home
+$portfolio: "index", "laboratorio-quant", "chi-sono", "en/index", "en/quant-lab", "en/about";
+@each $slug in $portfolio {
+  body[data-slug="#{$slug}"] .sidebar.right {
+    display: none !important;
+  }
+}
+body[data-slug="index"],
+body[data-slug="en/index"] {
+  .article-title,
+  .breadcrumb-container {
+    display: none;
+  }
+  article h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+    margin-top: 0.5rem;
+  }
+}
+
+// immagini dei grafici a tutta larghezza, con bordo luminoso
+article img[src$=".svg"] {
+  width: 100%;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-radius: 10px;
+  box-shadow: 0 0 24px rgba(0, 120, 255, 0.12);
+}
