@@ -1,0 +1,113 @@
+@use "./variables.scss" as *;
+
+// Tema neon, uguale al grafo del secondo cervello in Obsidian
+// ciano #00E5FF · viola #8B5CFF · blu #2F7BFF · lilla #E070FF · bianco per l'indice
+
+:root {
+  --neon-ciano: #00e5ff;
+  --neon-viola: #8b5cff;
+  --neon-blu: #2f7bff;
+  --neon-lilla: #e070ff;
+}
+
+html,
+body {
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(0, 120, 255, 0.22), transparent 60%),
+    radial-gradient(ellipse at 50% 40%, #081a33 0%, #040b1c 55%, #01030a 100%) fixed;
+  background-color: #01030a;
+}
+
+// titoli con un leggero bagliore
+h1,
+h2,
+.page-title a {
+  color: #fff;
+  text-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+}
+h2 {
+  border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+  padding-bottom: 0.2em;
+}
+h3 {
+  color: var(--neon-lilla);
+}
+
+// link interni ciano, esterni blu
+a.internal {
+  color: var(--neon-ciano);
+  background-color: rgba(0, 229, 255, 0.08);
+  border-radius: 4px;
+}
+a.internal:hover {
+  background-color: rgba(0, 229, 255, 0.18);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.35);
+}
+a.external {
+  color: #7fb0ff;
+}
+
+// riquadri (grafo, ricerca, callout) con bordo luminoso
+.graph > .graph-outer,
+.graph > .global-graph-outer > .global-graph-container,
+.search > .search-button,
+.callout {
+  border: 1px solid rgba(0, 229, 255, 0.25) !important;
+  box-shadow:
+    0 0 24px rgba(0, 120, 255, 0.15),
+    inset 0 0 24px rgba(0, 229, 255, 0.04);
+  border-radius: 10px;
+}
+.graph > .global-graph-outer > .global-graph-container {
+  background: radial-gradient(ellipse at center, #081a33 0%, #040b1c 60%, #01030a 100%);
+}
+
+// colori dei nodi del grafo
+.graph-view.color-fill {
+  color: var(--neon-ciano);
+}
+.graph-view.color-fill-focused {
+  color: #ffffff;
+}
+.graph-view.color-fill-tag {
+  color: var(--neon-viola);
+}
+.graph-view.color-line {
+  color: rgba(0, 229, 255, 0.28);
+}
+.graph-view.color-line-highlight {
+  color: var(--neon-ciano);
+}
+.graph-view.color-text {
+  color: #eef4ff;
+}
+
+// tabelle
+table {
+  border-collapse: collapse;
+}
+th {
+  color: var(--neon-ciano);
+  border-bottom: 1px solid rgba(0, 229, 255, 0.4) !important;
+}
+td {
+  border-bottom: 1px solid rgba(111, 132, 173, 0.2);
+}
+
+// codice
+pre,
+code {
+  background-color: rgba(8, 26, 51, 0.8) !important;
+  border-radius: 6px;
+}
+
+// schede dei progetti nella home
+.callout[data-callout="progetto"] {
+  --color: 0, 229, 255;
+  --border: rgba(0, 229, 255, 0.35);
+  --bg: rgba(0, 229, 255, 0.05);
+}
+
+::selection {
+  background: rgba(139, 92, 255, 0.45);
+}
