@@ -22,5 +22,5 @@ La discesa del gradiente è il modo in cui un modello "impara": aggiusta i param
 Nelle reti neurali ogni passo di allenamento si conclude proprio con un passo di discesa del gradiente applicato a ogni peso.
 
 ## Collegamenti
-- Si basa sul concetto di MSE visto in [[statistica-per-il-machine-learning]].
-- Vedi anche [[reti-neurali]] (backpropagation) e [[random-forest-e-gradient-boosting]] (anche il boosting usa un learning rate).
+- Si basa sul concetto di MSE visto in [[statistica-per-il-machine-learning|statistica per il machine learning]].
+- Vedi anche [[reti-neurali|reti neurali]] (backpropagation) e [[random-forest-e-gradient-boosting|random forest e gradient boosting]] (anche il boosting usa un learning rate).

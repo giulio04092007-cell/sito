@@ -1,31 +1,37 @@
 ---
 title: Ciao, sono Giulio
 publish: true
-description: Studente di Statistica e Gestione delle Informazioni, 19 anni. Imparo Python, machine learning e AI costruendo cose.
+description: "Studente di Statistica in Bicocca, 19 anni. Un laboratorio quant simulato con risultati onesti e appunti di machine learning e AI."
 ---
 
-Ho **19 anni** e studio **Statistica e Gestione delle Informazioni** all'Università di Milano-Bicocca.
-Sto imparando **Python** e il **machine learning**, e il modo in cui imparo meglio è costruire cose vere e prendere appunti su tutto.
+**Studente di Statistica e Gestione delle Informazioni** all'Università di Milano-Bicocca, 19 anni.
+Mi interessano la **data science**, il **machine learning** e la **finanza quantitativa**, e soprattutto una domanda: *come si fa a non farsi ingannare dai numeri?*
 
-Questo sito è un pezzo del mio **secondo cervello**: una piccola wiki di note collegate tra loro, che vedi anche come grafo qui a destra. Le pagine sono quelle che ho scelto di rendere pubbliche, riscritte con l'aiuto dell'AI per chi non mi conosce.
+[Il mio GitHub](https://github.com/giulio04092007-cell) · [I progetti](progetti)
 
-## Cosa trovi qui
+## 📈 In evidenza: un laboratorio quant che dice la verità
 
-- 🛰️ **[[progetti|I miei progetti]]**: un laboratorio di trading quantitativo *simulato* (con i risultati veri, anche quelli negativi), il percorso di preparazione al corso AI di EPICODE e il secondo cervello stesso.
-- 🧠 **Le note**, spiegate con parole mie mentre le imparo:
-  - 📊 [[statistica-ml/index|Statistica e machine learning]]
-  - 🤖 [[ai/index|AI e LLM]]
-  - 📈 [[quant/index|Metodo quant]]: come non farsi ingannare dai backtest
+Ho costruito in Python un laboratorio che prova strategie di investimento **solo in simulazione**, con regole pensate per smascherare i risultati troppo belli.
 
-> [!note] Come leggere le note
-> Sono appunti di uno studente, non lezioni di un esperto: possono contenere errori o semplificazioni.
-> Clicca sui collegamenti evidenziati o sui pallini del grafo per saltare da un'idea all'altra.
-
-## Cosa sto imparando adesso
-
-| Area | Cosa |
+| | |
 |---|---|
-| Programmazione | Python, NumPy, pandas, scikit-learn |
-| Statistica | probabilità, inferenza, statistica per il machine learning |
-| AI | reti neurali, LLM, RAG, agenti |
-| Strumenti | Git e GitHub, Obsidian, assistenti AI per programmare |
+| **42** | pre-registrazioni: regole e soglie scritte *prima* di guardare i risultati |
+| **+5,7% → ~0** | il vantaggio del primo modello, sparito dopo aver corretto la [[distorsione-del-sopravvissuto\|distorsione del sopravvissuto]] |
+| **+42,7% → crollo −80%** | una variante perfetta sui dati di sviluppo, smascherata dalla [[cassaforte-fuori-campione\|cassaforte (prova fuori campione)]] |
+| **1 su 14** | prove di rendimento superate, e di pochissimo |
+
+La conclusione per ora: **battere il mercato è difficile davvero**, e il metodo serve soprattutto a fermare le illusioni. → [[progetti|Il progetto completo]] · [[lezioni-del-quant|Le lezioni in 8 punti]]
+
+## 🧠 Appunti di studio
+
+Le note che scrivo mentre studio, organizzate come una piccola wiki collegata (il grafo mostra i collegamenti):
+
+- 📈 [[quant/index|Metodo quant]]: pre-registrazione, Sharpe deflazionato, costi e tasse
+- 📊 [[statistica-ml/index|Statistica e machine learning]]: dalla preparazione dei dati alla validazione dei modelli
+- 🤖 [[ai/index|AI e LLM]]: reti neurali, embedding, RAG, agenti
+
+## Strumenti
+
+**Python** (NumPy, pandas, scikit-learn) · **statistica** (inferenza, test, regressione) · **Git e GitHub** · **Obsidian**
+
+*Lavoro con assistenti AI, sia per il codice sia per scrivere queste note: qui racconto cosa ho imparato e cosa ho scoperto.*

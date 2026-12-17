@@ -111,3 +111,15 @@ code {
 ::selection {
   background: rgba(139, 92, 255, 0.45);
 }
+
+// pagine di sezione: c'è già l'elenco ragionato scritto a mano, nascondo quello automatico con le date
+.page-listing {
+  display: none;
+}
+
+// tabella dei numeri in evidenza nella home
+article table td:first-child strong {
+  color: var(--neon-ciano);
+  font-size: 1.15em;
+  white-space: nowrap;
+}

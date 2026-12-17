@@ -30,7 +30,7 @@ La ReLU prevale perché è velocissima da calcolare e la sua derivata è semplic
 1. **forward**: la rete calcola la previsione;
 2. **loss**: misura l'errore;
 3. **backpropagation**: calcola la derivata dell'errore rispetto a ogni peso, partendo dall'uscita, grazie alla regola della catena;
-4. **aggiornamento**: applica un passo di [[discesa-del-gradiente]] a ogni peso.
+4. **aggiornamento**: applica un passo di [[discesa-del-gradiente|discesa del gradiente]] a ogni peso.
 
 In questo ciclo, un'**epoca** è un giro completo su tutti i dati, un **batch** è un gruppetto di dati elaborato insieme (ad esempio 32) e il **learning rate** è la lunghezza del passo.
 
@@ -40,6 +40,6 @@ Sul dataset MNIST (70.000 cifre 28×28), una rete normale arriva a circa **97%**
 Le **GPU** eseguono in parallelo i miliardi di prodotti scalari richiesti e per questi esperimenti si possono usare anche gratuitamente su Google Colab.
 
 ## Collegamenti
-- Si basano su [[regressione-lineare-e-logistica]] e [[discesa-del-gradiente]].
-- Le curve di allenamento e il `Dropout` contro l'overfitting: [[overfitting-e-data-leakage]].
-- Le reti allenate su miliardi di frasi portano a [[testi-e-embedding]] e agli [[llm-e-prompt]].
+- Si basano su [[regressione-lineare-e-logistica|regressione lineare e regressione logistica]] e [[discesa-del-gradiente|discesa del gradiente]].
+- Le curve di allenamento e il `Dropout` contro l'overfitting: [[overfitting-e-data-leakage|overfitting e data leakage]].
+- Le reti allenate su miliardi di frasi portano a [[testi-e-embedding|testi in numeri: TF-IDF ed embedding]] e agli [[llm-e-prompt|LLM: come funzionano e come usarli da Python]].

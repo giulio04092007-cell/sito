@@ -7,6 +7,9 @@ tags: [ai]
 
 Riaddestrare un modello già allenato per adattarlo a un compito preciso.
 
+
+I risultati qui sotto sono quelli degli esperimenti della guida del corso (moduli facoltativi), non prove fatte da me.
+
 | Tecnica | Cosa fa | Risultato |
 |---|---|---|
 | **Fine-tuning di BERT** | riaddestra BERT italiano (110 milioni di parametri) su 225 recensioni | test **100%**, frasi difficili circa **80%**; TF-IDF sulle 16 frasi difficili **50%** |
@@ -15,7 +18,7 @@ Riaddestrare un modello già allenato per adattarlo a un compito preciso.
 
 ## I cinque passi di PyTorch
 `out = modello(x)` → `loss = criterio(out, y)` → `loss.backward()` → `optimizer.step()` → `optimizer.zero_grad()`:
-sono gli stessi quattro passi delle [[reti-neurali]], più l'azzeramento dei **gradienti** prima del giro successivo.
+sono gli stessi quattro passi delle [[reti-neurali|reti neurali]], più l'azzeramento dei **gradienti** prima del giro successivo.
 
 Per allenare un LLM, le etichette del **prompt** valgono `-100`: in questo modo il modello impara solo dalla risposta e non a ripetere la domanda.
 
@@ -24,5 +27,5 @@ Per allenare un LLM, le etichette del **prompt** valgono `-100`: in questo modo 
 - Con i modelli grandi i risultati cambiano un po' da un computer all'altro.
 
 ## Collegamenti
-- si basa su [[reti-neurali]] e [[llm-e-prompt]]
-- vedi anche [[dentro-un-llm]]
+- si basa su [[reti-neurali|reti neurali]] e [[llm-e-prompt|LLM: come funzionano e come usarli da Python]]
+- vedi anche [[dentro-un-llm|dentro un LLM: direzioni dei concetti e steering]]

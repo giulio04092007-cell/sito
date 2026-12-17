@@ -13,7 +13,7 @@ tags: [ai]
 3. L'LLM riceve la domanda e i pezzi trovati, con l'istruzione di rispondere usando **solo** quei testi: così riesce a rispondere su informazioni che non conosceva e **inventa molto meno**. Un prompt «anti-invenzione» chiede anche di citare la sezione e di dire «non lo trovo» se l'informazione manca.
 
 ## Misurare a ogni passo
-*hit@k* indica la frazione delle domande di prova per cui il pezzo giusto è tra i primi *k* risultati. In una prova su un regolamento di 13 articoli e 31 paragrafi con 26 domande, ho confrontato diversi retriever:
+*hit@k* indica la frazione delle domande di prova per cui il pezzo giusto è tra i primi *k* risultati. Nell'esercitazione del corso che ho studiato, su un regolamento di 13 articoli e 31 paragrafi con 26 domande, si confrontano diversi retriever:
 
 | Retriever | hit@1 | hit@3 | hit@10 |
 |---|---|---|---|
@@ -28,5 +28,5 @@ Quello che emerge è chiaro: un modello migliore sulla carta può non cambiare n
 ⚠️ Documenti con dati personali non vanno caricati su ambienti cloud pubblici né inviati a servizi esterni, perché passano dai loro server.
 
 ## Collegamenti
-- si basa su [[testi-e-embedding]] e [[llm-e-prompt]]
-- la fedeltà delle risposte si controlla con un LLM giudice: [[valutare-app-con-llm]]
+- si basa su [[testi-e-embedding|testi in numeri: TF-IDF ed embedding]] e [[llm-e-prompt|LLM: come funzionano e come usarli da Python]]
+- la fedeltà delle risposte si controlla con un LLM giudice: [[valutare-app-con-llm|valutare un'app con LLM]]

@@ -23,4 +23,4 @@ Portare un modello fuori dal notebook significa trasformarlo in un programma che
 Quando si pubblica un progetto su GitHub servono un README, un file `requirements.txt` e risultati onesti, senza mai caricare dati personali né chiavi.
 
 ## Collegamenti
-- MCP e strumenti: [[agenti-ai]]
+- MCP e strumenti: [[agenti-ai|agenti AI]]

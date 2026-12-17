@@ -16,6 +16,6 @@ Qui raccolgo le idee fondamentali di statistica che tornano dentro i modelli di 
 In sintesi, gran parte del machine learning supervisionato si riduce a questo: trovare i parametri che rendono l'errore più piccolo possibile.
 
 ## Collegamenti
-- Come si trovano quei parametri: [[discesa-del-gradiente]].
-- Precisione e richiamo come probabilità condizionate: [[metriche-dei-modelli]].
-- La normalizzazione in pratica: [[numpy-array-e-vettorizzazione]].
+- Come si trovano quei parametri: [[discesa-del-gradiente|discesa del gradiente]].
+- Precisione e richiamo come probabilità condizionate: [[metriche-dei-modelli|metriche: come si misura un modello]].
+- La normalizzazione in pratica: [[numpy-array-e-vettorizzazione|numPy: array e calcoli senza cicli]].

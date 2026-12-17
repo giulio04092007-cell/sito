@@ -20,5 +20,5 @@ Servono gestione degli errori e un **limite ai passi**.
 Un server MCP (*Model Context Protocol*) espone strumenti (nome, descrizione, parametri) a qualunque assistente compatibile; anche lì gli input ricevuti vanno sempre controllati.
 
 ## Collegamenti
-- come si misura se un agente sceglie bene: [[valutare-app-con-llm]]
-- si basa su [[llm-e-prompt]] (output strutturato in JSON)
+- come si misura se un agente sceglie bene: [[valutare-app-con-llm|valutare un'app con LLM]]
+- si basa su [[llm-e-prompt|LLM: come funzionano e come usarli da Python]] (output strutturato in JSON)

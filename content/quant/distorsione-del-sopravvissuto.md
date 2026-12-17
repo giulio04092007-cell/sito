@@ -5,9 +5,6 @@ description: "Perché testare solo le aziende che esistono oggi falsa i backtest
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 Se fai un backtest usando **solo le aziende che esistono oggi**, escludi senza volerlo quelle fallite o uscite dall'indice. Così il passato sembra più bello di quanto fosse davvero.
 
 ## Cosa è successo nei miei esperimenti
@@ -21,4 +18,4 @@ Se fai un backtest usando **solo le aziende che esistono oggi**, escludi senza v
 Le regole simulate sulle azioni USA devono battere il mercato **anche dal primo anno pulito** (copertura ≥ 85%: 2019-2020). Questa regola riguarda tutte le mie strategie con azioni USA: la fondamentale C, la combinata D, l'aggressiva E e quella di breve termine F.
 
 ## Collegamenti
-- Riguarda le [[strategie-campioni]]
+- Riguarda le [[strategie-campioni|le strategie campioni (C, D, E, F)]]

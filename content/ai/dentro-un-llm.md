@@ -5,7 +5,7 @@ description: "Come i concetti corrispondono a direzioni nelle attivazioni di un 
 tags: [ai]
 ---
 
-Un concetto (es. «rispondi in inglese») corrisponde a una **direzione** nelle attivazioni del modello, e si può trovare, leggere, spingere o cancellare. In un esperimento sul concetto «l'utente mi ha chiesto di rispondere in inglese», su un modello da 1,5 miliardi di parametri:
+Un concetto (es. «rispondi in inglese») corrisponde a una **direzione** nelle attivazioni del modello, e si può trovare, leggere, spingere o cancellare. Nell'esperimento del corso sul concetto «l'utente mi ha chiesto di rispondere in inglese», su un modello da 1,5 miliardi di parametri:
 
 | Operazione | Come | Risultato |
 |---|---|---|
@@ -17,5 +17,5 @@ Un concetto (es. «rispondi in inglese») corrisponde a una **direzione** nelle 
 Queste operazioni sono la base dell'**abliteration** e della ricerca sulla sicurezza dei modelli.
 
 ## Collegamenti
-- il prodotto scalare della sonda è quello di [[numpy-array-e-vettorizzazione]]
-- vedi anche [[fine-tuning-lora-dpo]] (l'altro modo di cambiare un modello)
+- il prodotto scalare della sonda è quello di [[numpy-array-e-vettorizzazione|numPy: array e calcoli senza cicli]]
+- vedi anche [[fine-tuning-lora-dpo|fine-tuning, LoRA e DPO]] (l'altro modo di cambiare un modello)

@@ -30,5 +30,5 @@ Prima di iniziare a pulire i dati mi chiedo sempre:
 - Riempire con `0` senza pensarci può falsare i dati: per le ore di sonno, `0` vuol dire «non ha dormito», non «non lo so».
 
 ## Collegamenti
-- Una colonna che contiene già la risposta è un caso di data leakage: [[overfitting-e-data-leakage]].
-- La correlazione di Pearson è approfondita in [[statistica-per-il-machine-learning]].
+- Una colonna che contiene già la risposta è un caso di data leakage: [[overfitting-e-data-leakage|overfitting e data leakage]].
+- La correlazione di Pearson è approfondita in [[statistica-per-il-machine-learning|statistica per il machine learning]].

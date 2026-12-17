@@ -22,7 +22,7 @@ Un LLM usato dentro un programma, non in chat.
 La chiave API è come una password: non va mai messa dentro un file di codice né caricata su GitHub, ma letta dalle variabili d'ambiente con `os.environ`.
 
 ## Collegamenti
-- per farlo rispondere sui propri documenti: [[rag]]
-- per fargli usare strumenti: [[agenti-ai]]
-- per cambiarlo davvero: [[fine-tuning-lora-dpo]]; per guardarci dentro: [[dentro-un-llm]]
-- si basa su [[testi-e-embedding]]
+- per farlo rispondere sui propri documenti: [[rag|RAG: un LLM che risponde sui propri documenti]]
+- per fargli usare strumenti: [[agenti-ai|agenti AI]]
+- per cambiarlo davvero: [[fine-tuning-lora-dpo|fine-tuning, LoRA e DPO]]; per guardarci dentro: [[dentro-un-llm|dentro un LLM: direzioni dei concetti e steering]]
+- si basa su [[testi-e-embedding|testi in numeri: TF-IDF ed embedding]]

@@ -33,6 +33,6 @@ Un esempio concreto su 100 persone: 8 VP, 4 FP, 2 FN (e quindi 86 VN) danno prec
 - Entrambe valutano le **probabilità** senza fissare una soglia: vanno quindi passate le probabilità previste, non le classi.
 
 ## Collegamenti
-- Precisione = $P(\text{malato} \mid \text{segnalato})$ e richiamo = $P(\text{segnalato} \mid \text{malato})$: [[statistica-per-il-machine-learning]].
-- Come calcolarle senza imbrogliare: [[train-test-e-cross-validation]].
-- Per le applicazioni basate su LLM si valuta in modo diverso: [[valutare-app-con-llm]].
+- Precisione = $P(\text{malato} \mid \text{segnalato})$ e richiamo = $P(\text{segnalato} \mid \text{malato})$: [[statistica-per-il-machine-learning|statistica per il machine learning]].
+- Come calcolarle senza imbrogliare: [[train-test-e-cross-validation|train, test e cross-validation]].
+- Per le applicazioni basate su LLM si valuta in modo diverso: [[valutare-app-con-llm|valutare un'app con LLM]].

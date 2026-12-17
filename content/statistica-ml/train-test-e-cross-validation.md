@@ -25,6 +25,6 @@ Per sapere se un modello funziona **davvero** su casi nuovi bisogna dividere i d
 Attenzione: `scoring="neg_mean_absolute_error"` restituisce il MAE **con il segno meno**, quindi va riportato positivo per leggerlo.
 
 ## Collegamenti
-- L'idea del test chiuso nel cassetto è la stessa della [[cassaforte-fuori-campione]] nei test sui mercati, e per i dati finanziari con una data vale la stessa regola temporale di `TimeSeriesSplit`.
-- Cosa succede se non si separano i dati correttamente: [[overfitting-e-data-leakage]].
-- Cosa misurare: [[metriche-dei-modelli]].
+- L'idea del test chiuso nel cassetto è la stessa della [[cassaforte-fuori-campione|cassaforte (prova fuori campione)]] nei test sui mercati, e per i dati finanziari con una data vale la stessa regola temporale di `TimeSeriesSplit`.
+- Cosa succede se non si separano i dati correttamente: [[overfitting-e-data-leakage|overfitting e data leakage]].
+- Cosa misurare: [[metriche-dei-modelli|metriche: come si misura un modello]].

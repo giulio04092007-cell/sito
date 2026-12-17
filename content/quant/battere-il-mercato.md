@@ -5,9 +5,6 @@ description: "Come valuto una strategia simulata: rendimento netto e perdita mas
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 Il mio obiettivo in questi esperimenti è **battere il mercato comprato e tenuto**: una strategia simulata vale solo se, al netto di costi e tasse, rende più di comprare l'indice e non toccarlo, **senza perdere di più** nei crolli.
 
 ## Il riferimento usato
@@ -22,5 +19,5 @@ Il mio obiettivo in questi esperimenti è **battere il mercato comprato e tenuto
 Una strategia che rende di più ma perde molto di più nei crolli non la considero migliore: ad esempio, in un mio esperimento precedente una variante era arrivata a +14,9% annuo, ma con una perdita massima del −80%.
 
 ## Collegamenti
-- Il vantaggio può essere finto: vedi [[distorsione-del-sopravvissuto]]
-- Dal vivo il giudizio arriva dopo 252, 504 o 756 giorni: vedi [[giudizio-dal-vivo]]
+- Il vantaggio può essere finto: vedi [[distorsione-del-sopravvissuto|distorsione del sopravvissuto]]
+- Dal vivo il giudizio arriva dopo 252, 504 o 756 giorni: vedi [[giudizio-dal-vivo|giudizio dal vivo]]

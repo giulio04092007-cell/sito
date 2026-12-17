@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Giulio · secondo cervello
+  pageTitle: Giulio · Statistica, ML e quant
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -154,6 +154,12 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      sort:
+        - by: tag
+          firstTagOnly: true
+        - folder
+        - title
     layout:
       position: left
       priority: 50
@@ -199,7 +205,7 @@ plugins:
       position: beforeBody
       priority: 10
   - source: "@quartz-community/content-meta"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 20
@@ -242,7 +248,8 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links: {}
+      links:
+        GitHub: https://github.com/giulio04092007-cell
     layout:
       position: footer
       priority: 50

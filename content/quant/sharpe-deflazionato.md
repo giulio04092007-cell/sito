@@ -5,9 +5,6 @@ description: "Due misure per stimare se il risultato di una simulazione è merit
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 Sono due misure statistiche che uso per capire se un buon risultato in simulazione può essere solo **fortuna**, tenendo conto di quante regole sono state provate.
 
 - **DSR** (Deflated Sharpe Ratio, López de Prado): stima la probabilità che lo Sharpe Ratio sia reale dopo aver "scontato" il numero di tentativi N. La soglia che uso è **DSR ≥ 0,95**.
@@ -18,5 +15,5 @@ Sono due misure statistiche che uso per capire se un buon risultato in simulazio
 - Registro anti-fortuna: ogni prova sul passato aumenta N, e ho fissato posti limitati (6 per ogni strategia campione, 12 in tutto all'anno).
 
 ## Collegamenti
-- Si basa su [[pre-registrazione]]
-- Vedi anche [[cassaforte-fuori-campione]]
+- Si basa su [[pre-registrazione|pre-registrazione]]
+- Vedi anche [[cassaforte-fuori-campione|cassaforte (prova fuori campione)]]

@@ -20,8 +20,8 @@ Per far lavorare un modello sul testo bisogna trasformare le frasi in numeri.
 - Parole usate negli stessi contesti hanno significati simili e finiscono vicine; l'esempio classico è `re − uomo + donna ≈ regina`.
 - **Similarità del coseno**: misura quanto due vettori puntano nella stessa direzione (va da −1 a 1: 1 = stessa direzione, molto simili; 0 = niente in comune; −1 = direzioni opposte), senza contare la lunghezza. È un prodotto scalare diviso le due lunghezze.
 
-In una prova su 12 domande scritte con parole diverse dal testo, gli embedding hanno trovato il pezzo giusto tra i primi 3 risultati in **12 su 12** casi, mentre TF-IDF in **7 su 12**.
+Nell'esempio del corso, su 12 domande scritte con parole diverse dal testo, gli embedding hanno trovato il pezzo giusto tra i primi 3 risultati in **12 su 12** casi, mentre TF-IDF in **7 su 12**.
 
 ## Collegamenti
-- sono il motore della ricerca nel [[rag]]
-- si basa su [[reti-neurali]] e sul prodotto scalare di [[numpy-array-e-vettorizzazione]]
+- sono il motore della ricerca nel [[rag|RAG: un LLM che risponde sui propri documenti]]
+- si basa su [[reti-neurali|reti neurali]] e sul prodotto scalare di [[numpy-array-e-vettorizzazione|numPy: array e calcoli senza cicli]]

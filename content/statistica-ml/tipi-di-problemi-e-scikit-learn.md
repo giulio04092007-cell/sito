@@ -29,5 +29,5 @@ modello.score(X_test, y_test)         # 4. misura
 Attenzione a `train_test_split`: restituisce sempre nell'ordine **`X_train, X_test, y_train, y_test`**. Sbagliare l'ordine delle variabili è l'errore più frequente.
 
 ## Collegamenti
-- I modelli principali: [[regressione-lineare-e-logistica]], [[knn-alberi-kmeans-svm]], [[random-forest-e-gradient-boosting]].
-- Come dividere i dati e misurare i risultati: [[train-test-e-cross-validation]], [[metriche-dei-modelli]].
+- I modelli principali: [[regressione-lineare-e-logistica|regressione lineare e regressione logistica]], [[knn-alberi-kmeans-svm|k-NN, alberi di decisione, K-means, SVM]], [[random-forest-e-gradient-boosting|random forest e gradient boosting]].
+- Come dividere i dati e misurare i risultati: [[train-test-e-cross-validation|train, test e cross-validation]], [[metriche-dei-modelli|metriche: come si misura un modello]].

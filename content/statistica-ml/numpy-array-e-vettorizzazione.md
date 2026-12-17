@@ -22,5 +22,5 @@ NumPy permette di fare calcoli su tanti numeri tutti insieme: si scrive l'operaz
 - `*` moltiplica elemento per elemento, mentre `@` moltiplica e somma (prodotto scalare).
 
 ## Collegamenti
-- La normalizzazione torna in [[statistica-per-il-machine-learning]] (il punteggio z) e in [[train-test-e-cross-validation]] (`StandardScaler`).
-- Il prodotto `matrice @ pesi` è la base di [[regressione-lineare-e-logistica]] e del neurone in [[reti-neurali]].
+- La normalizzazione torna in [[statistica-per-il-machine-learning|statistica per il machine learning]] (il punteggio z) e in [[train-test-e-cross-validation|train, test e cross-validation]] (`StandardScaler`).
+- Il prodotto `matrice @ pesi` è la base di [[regressione-lineare-e-logistica|regressione lineare e regressione logistica]] e del neurone in [[reti-neurali|reti neurali]].

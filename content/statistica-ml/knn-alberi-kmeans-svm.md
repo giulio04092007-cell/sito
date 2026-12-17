@@ -16,6 +16,6 @@ Qui riassumo altri quattro modelli classici di machine learning, come funzionano
 In K-means, il parametro `n_init=10` fa riprovare l'algoritmo 10 volte partendo da centri diversi e tiene il risultato migliore.
 
 ## Collegamenti
-- La diagnosi train/test di overfitting e underfitting: [[overfitting-e-data-leakage]].
-- k-NN e SVM usano le distanze, quindi i dati vanno normalizzati: [[train-test-e-cross-validation]].
-- Molti alberi usati insieme: [[random-forest-e-gradient-boosting]].
+- La diagnosi train/test di overfitting e underfitting: [[overfitting-e-data-leakage|overfitting e data leakage]].
+- k-NN e SVM usano le distanze, quindi i dati vanno normalizzati: [[train-test-e-cross-validation|train, test e cross-validation]].
+- Molti alberi usati insieme: [[random-forest-e-gradient-boosting|random forest e gradient boosting]].

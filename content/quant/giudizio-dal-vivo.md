@@ -5,9 +5,6 @@ description: "Come valuto le strategie simulate in tempo reale dopo i backtest, 
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 Dopo i backtest, faccio girare le strategie **dal vivo in simulazione** e le giudico solo dopo abbastanza giorni di borsa.
 
 | Giorni di borsa | Giudizio |
@@ -20,5 +17,5 @@ Dopo i backtest, faccio girare le strategie **dal vivo in simulazione** e le giu
 Per questo, sotto i 63 giorni di borsa (circa 3 mesi) non do nessun giudizio: sono troppo pochi.
 
 ## Collegamenti
-- Si basa su [[battere-il-mercato]]
-- Riguarda le [[strategie-campioni]] e alle loro varianti
+- Si basa su [[battere-il-mercato|battere il mercato (il confronto giusto)]]
+- Riguarda le [[strategie-campioni|le strategie campioni (C, D, E, F)]] e le loro varianti

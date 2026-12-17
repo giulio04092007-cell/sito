@@ -5,9 +5,6 @@ description: "Cosa succede nelle simulazioni quando si esce dal mercato sotto la
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 L'idea di questa regola è semplice: si resta investiti quando il prezzo di fine mese è **sopra la media degli ultimi 10 fine mese**, e si esce in liquidità quando scende sotto.
 
 ## Cosa hanno mostrato le prove
@@ -20,4 +17,4 @@ L'idea di questa regola è semplice: si resta investiti quando il prezzo di fine
 Il trend **riduce le perdite** ma, con costi e tasse italiane, quasi sempre **rende meno** del mercato comprato e tenuto.
 
 ## Collegamenti
-- Costi e tasse: [[tasse-e-costi-trading]]
+- Costi e tasse: [[tasse-e-costi-trading|tasse e costi nel trading simulato]]

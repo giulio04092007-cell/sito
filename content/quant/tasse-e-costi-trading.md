@@ -5,9 +5,6 @@ description: "Le regole fiscali italiane e le commissioni usate nei miei simulat
 tags: [quant]
 ---
 
-> [!warning] Solo simulazioni
-> Sono esperimenti di statistica su dati passati e portafogli finti, non consigli di investimento: i risultati passati non dicono niente su quelli futuri.
-
 Nei miei simulatori applico le regole fiscali italiane e le commissioni di **Interactive Brokers**, perché senza di loro quasi tutte le strategie attive sembrano molto migliori di quanto siano nella realtà.
 
 ## Tasse (regime dichiarativo)
@@ -26,4 +23,4 @@ Nei miei simulatori applico le regole fiscali italiane e le commissioni di **Int
 - Nel breve termine, con 100 operazioni da 1.600 € l'anno serve un **13,1% lordo** per pareggiare un **mercato all'8%** su 10 anni.
 
 ## Collegamenti
-- Spiega perché spesso fallisce la regola [[trend-media-10-mesi]]
+- Spiega perché spesso fallisce la regola [[trend-media-10-mesi|trend: media a 10 mesi]]

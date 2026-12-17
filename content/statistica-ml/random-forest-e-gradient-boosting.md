@@ -12,6 +12,6 @@ Sono due modi diversi di mettere insieme tanti alberi di decisione per sbagliare
 Nel progetto finale del corso (prevedere il prezzo delle case) sono i due approcci da confrontare con la regressione lineare.
 
 ## Collegamenti
-- Si basano sull'albero singolo visto in [[knn-alberi-kmeans-svm]].
-- Il *learning rate* è lo stesso concetto di passo visto nella [[discesa-del-gradiente]].
-- Per sceglierne gli iperparametri senza imbrogliare: [[train-test-e-cross-validation]].
+- Si basano sull'albero singolo visto in [[knn-alberi-kmeans-svm|k-NN, alberi di decisione, K-means, SVM]].
+- Il *learning rate* è lo stesso concetto di passo visto nella [[discesa-del-gradiente|discesa del gradiente]].
+- Per sceglierne gli iperparametri senza imbrogliare: [[train-test-e-cross-validation|train, test e cross-validation]].

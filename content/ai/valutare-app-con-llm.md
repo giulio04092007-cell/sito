@@ -15,6 +15,6 @@ Migliorare un'app con LLM «a sensazione» non funziona: bisogna misurarla con i
 - Per un RAG si uniscono la misura del retriever (*hit@3*) e la fedeltà delle risposte.
 
 ## Collegamenti
-- è la stessa disciplina della finanza quantitativa: decidere prima come si misura e non adattarsi ai dati di prova, vedi [[pre-registrazione]] e [[overfitting-e-data-leakage]]
-- si applica a [[agenti-ai]] e [[rag]]
-- per i modelli classici: [[metriche-dei-modelli]]
+- è la stessa disciplina della finanza quantitativa: decidere prima come si misura e non adattarsi ai dati di prova, vedi [[pre-registrazione|pre-registrazione]] e [[overfitting-e-data-leakage|overfitting e data leakage]]
+- si applica a [[agenti-ai|agenti AI]] e [[rag|RAG: un LLM che risponde sui propri documenti]]
+- per i modelli classici: [[metriche-dei-modelli|metriche: come si misura un modello]]

@@ -18,6 +18,6 @@ Sono i due modelli di partenza più importanti: uno prevede un numero, l'altro u
 - Un singolo neurone con attivazione **sigmoide** funziona come una regressione logistica.
 
 ## Collegamenti
-- Si basa su [[discesa-del-gradiente]] e [[numpy-array-e-vettorizzazione]] (`matrice @ pesi`).
-- Come si misurano i risultati: [[metriche-dei-modelli]].
-- Vedi anche [[reti-neurali]] (una rete è fatta di tanti neuroni come questo, messi in strati).
+- Si basa su [[discesa-del-gradiente|discesa del gradiente]] e [[numpy-array-e-vettorizzazione|numPy: array e calcoli senza cicli]] (`matrice @ pesi`).
+- Come si misurano i risultati: [[metriche-dei-modelli|metriche: come si misura un modello]].
+- Vedi anche [[reti-neurali|reti neurali]] (una rete è fatta di tanti neuroni come questo, messi in strati).
