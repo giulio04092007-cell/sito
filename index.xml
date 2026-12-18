@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Giulio</title>
+      <link>https://giulio04092007-cell.github.io/sito</link>
+      <description>Ultime 10 note on Giulio</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Laboratorio quant</title>
+    <link>https://giulio04092007-cell.github.io/sito/laboratorio-quant</link>
+    <guid>https://giulio04092007-cell.github.io/sito/laboratorio-quant</guid>
+    <description><![CDATA[ Caso di studio: un laboratorio Python che prova strategie di investimento in simulazione, con pre-registrazione, cassaforte e risultati onesti. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 15:52:49 GMT</pubDate>
+  </item><item>
+    <title>Agenti AI</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/agenti-ai</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/agenti-ai</guid>
+    <description><![CDATA[ Come funziona un agente AI: il ciclo tra LLM e strumenti, le regole di sicurezza e il protocollo MCP per esporre funzioni agli assistenti. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>Dal notebook al prodotto</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/dal-notebook-al-prodotto</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/dal-notebook-al-prodotto</guid>
+    <description><![CDATA[ Gli strumenti essenziali per portare un modello di machine learning fuori dal notebook: ambienti virtuali, Git, SQL, MLflow, FastAPI, test e Docker. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>Dentro un LLM: direzioni dei concetti e steering</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/dentro-un-llm</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/dentro-un-llm</guid>
+    <description><![CDATA[ Come i concetti corrispondono a direzioni nelle attivazioni di un LLM e come si possono sondare, guidare con lo steering o cancellare. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>Fine-tuning, LoRA e DPO</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/fine-tuning-lora-dpo</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/fine-tuning-lora-dpo</guid>
+    <description><![CDATA[ Come adattare un modello già allenato a un compito specifico con fine-tuning completo, LoRA e DPO, più i cinque passi del ciclo di addestramento in PyTorch. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>AI e LLM</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/</guid>
+    <description><![CDATA[ Come funzionano le reti neurali e gli LLM e come si costruiscono app con l'AI: embedding, RAG, fine-tuning, agenti. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>LLM: come funzionano e come usarli da Python</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/llm-e-prompt</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/llm-e-prompt</guid>
+    <description><![CDATA[ Come funziona un LLM sotto il cofano e le tecniche principali per usarlo da Python: prompt, output strutturato con Pydantic e gestione delle chiavi API. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>RAG: un LLM che risponde sui propri documenti</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/rag</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/rag</guid>
+    <description><![CDATA[ Come funziona la Retrieval-Augmented Generation (RAG) e perché è fondamentale misurare ogni passaggio, dal retriever ibrido al re-ranking. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>Reti neurali</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/reti-neurali</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/reti-neurali</guid>
+    <description><![CDATA[ Come funziona una rete neurale artificiale: dal singolo neurone alle funzioni di attivazione, alla backpropagation e alle CNN per le immagini. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item><item>
+    <title>Testi in numeri: TF-IDF ed embedding</title>
+    <link>https://giulio04092007-cell.github.io/sito/appunti/ai/testi-e-embedding</link>
+    <guid>https://giulio04092007-cell.github.io/sito/appunti/ai/testi-e-embedding</guid>
+    <description><![CDATA[ Come trasformare le frasi in numeri per il machine learning, dai metodi basati sul conteggio come TF-IDF agli embedding che catturano il significato. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:39:31 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
