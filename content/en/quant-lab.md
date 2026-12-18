@@ -36,6 +36,14 @@ Finding a strategy that works on past data is easy. The hard part is telling whe
 
 Variant "C10" picked, each month, the best performer of the last 12 months among world stocks and gold, plus bitcoin from 2014 (when the euro data start). In development (2006-2017) it returned **+42.7% a year** and even passed the deflated Sharpe ratio. Once the vault was opened (2018-2026) it returned +14.9% a year against +10.2% for the market, but with a **maximum drawdown of −80%** from its peak: rejected, because the risk was far outside every threshold. Without the vault I would have approved it.
 
+| | C10 development | Market development | C10 vault | Market vault |
+|---|---|---|---|---|
+| Annual return | **+42.7%** | +4.1% | +14.9% | +10.2% |
+| Maximum drawdown | −36% | −53% | **−80%** | −34% |
+| Sharpe | 1.10 | 0.46 | **0.58** | 0.92 |
+
+The warning sign was there: from 2006 to 2015 C10 had tripled its capital; in 2016-17 alone, fully in bitcoin, it multiplied it by 31. The tests against luck were passed (deflated Sharpe 0.997 over 13 variants, probability of overfitting 3.6%), but they don't measure how much a result depends on a single asset. In the vault it returned more than the market, but with much higher risk: its Sharpe fell below the market's.
+
 ### 2. The "easy" edge was a data error
 
 ![How much using only surviving companies inflated the backtests, year by year](../immagini/sopravvissuti.svg)
@@ -47,6 +55,22 @@ The first model seemed to beat the market by **5.7% a year**. All of it was an e
 ![Outcome of the 42 pre-registrations](../immagini/preregistrazioni.svg)
 
 Of the 42 pre-registrations, 16 were performance tests: **13 rejected, 3 passed**: a new idea that improved a strategy by about 0.1 points, a balance-sheet filter added to the fundamental strategy, and a robustness test. The others were lab rules, measurements, or tests still running live.
+
+## Data and limits
+
+| | |
+|---|---|
+| **US stocks** | *historical* S&P 500: 1,209 tickers, including those that left the index. The first model used today's 134 companies, which is where the survivorship error came from |
+| **Other assets** | world stocks, gold and bitcoin (euro data from 2014) |
+| **Periods** | development 2006-2017, vault 2018-2026 |
+| **Sources** | Yahoo Finance (prices), FRED (rates and macro), SEC (financial statements): all free |
+| **Checks** | dozens of automated tests, including one that blocks any change to the fixed thresholds of the pre-registrations |
+
+**What this project does not prove:**
+- **Incomplete data**: Yahoo has prices for only 66% of the companies that were in the S&P 500 in 2010 (98% in 2025). So results on US stocks really count only from 2019, the first year with at least 85% coverage.
+- **Europe**: the European stocks result uses 60 of today's companies, so it has the same survivorship error and I don't consider it valid.
+- **No real money**: the best strategies are tracked live only in simulation, for a few weeks so far. A verdict needs 2-3 years.
+- **Code written with AI**: most of the code was written by AI assistants. That is why every result has to pass the automated tests and the thresholds fixed beforehand in the pre-registration.
 
 ## What I learned
 

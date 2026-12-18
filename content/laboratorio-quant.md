@@ -34,6 +34,14 @@ La difficoltà vera non è trovare una strategia che funzioni sul passato: è fa
 
 La variante "C10" sceglieva ogni mese lo strumento migliore degli ultimi 12 mesi tra azioni del mondo e oro, e dal 2014 (quando iniziano i dati in euro) anche bitcoin. Nello sviluppo (2006-2017) rendeva **+42,7% l'anno** e superava anche lo Sharpe deflazionato. Aperta la cassaforte (2018-2026) rendeva +14,9% l'anno contro il +10,2% del mercato, ma con una **perdita massima del −80%** dal picco: bocciata, perché il rischio era fuori da ogni soglia. Senza la cassaforte l'avrei promossa.
 
+| | C10 sviluppo | Mercato sviluppo | C10 cassaforte | Mercato cassaforte |
+|---|---|---|---|---|
+| Rendimento annuo | **+42,7%** | +4,1% | +14,9% | +10,2% |
+| Perdita massima | −36% | −53% | **−80%** | −34% |
+| Sharpe | 1,10 | 0,46 | **0,58** | 0,92 |
+
+Il segnale d'allarme c'era: dal 2006 al 2015 C10 aveva triplicato il capitale; nel solo 2016-17, tutta in bitcoin, lo ha moltiplicato per 31. I test contro la fortuna erano superati (Sharpe deflazionato 0,997 su 13 varianti, probabilità di sovra-adattamento 3,6%), ma non misurano quanto un risultato dipende da un solo strumento. Nella cassaforte rendeva di più del mercato, ma con un rischio molto più alto: lo Sharpe è sceso sotto quello del mercato.
+
 ### 2. Il vantaggio "facile" era un errore nei dati
 
 ![Quanto gonfiava i backtest usare solo le aziende sopravvissute, anno per anno](immagini/sopravvissuti.svg)
@@ -45,6 +53,22 @@ Il primo modello sembrava battere il mercato del **5,7% l'anno**. Era tutto un e
 ![Esito delle 42 pre-registrazioni](immagini/preregistrazioni.svg)
 
 Delle 42 pre-registrazioni, 16 erano prove di rendimento: **13 bocciate, 3 passate**: un'idea nuova che migliorava una strategia di circa 0,1 punti, un filtro sui bilanci entrato nella strategia fondamentale e una prova di robustezza superata. Le altre erano regole del laboratorio, misure o prove ancora in corso dal vivo.
+
+## Dati e limiti
+
+| | |
+|---|---|
+| **Azioni USA** | S&P 500 *storico*: 1.209 titoli, compresi quelli usciti dall'indice. Il primo modello usava le 134 aziende di oggi, e da lì è nato l'errore dei sopravvissuti |
+| **Altri strumenti** | azioni del mondo, oro e bitcoin (dati in euro dal 2014) |
+| **Periodi** | sviluppo 2006-2017, cassaforte 2018-2026 |
+| **Fonti** | Yahoo Finance (prezzi), FRED (tassi e macro), SEC (bilanci): tutte gratuite |
+| **Controlli** | decine di test automatici, tra cui uno che blocca ogni modifica alle soglie fisse delle pre-registrazioni |
+
+**Cosa questo progetto non dimostra:**
+- **Dati incompleti**: Yahoo ha i prezzi solo del 66% delle aziende che erano nell'S&P 500 nel 2010 (98% nel 2025). Per questo i risultati sulle azioni USA contano davvero solo dal 2019, il primo anno con copertura almeno dell'85%.
+- **Europa**: il risultato sulle azioni europee usa 60 aziende di oggi, quindi ha lo stesso errore dei sopravvissuti e non lo considero valido.
+- **Niente soldi veri**: le strategie migliori sono seguite dal vivo solo in simulazione, da poche settimane. Servono 2-3 anni per un giudizio.
+- **Codice scritto con l'AI**: gran parte del codice l'hanno scritto assistenti AI. Per questo ogni risultato deve passare dai test automatici e dalle soglie fissate prima nella pre-registrazione.
 
 ## Cosa ho imparato
 
